@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Проект по математике</title>
+<link rel="stylesheet" href="polina.css">
+</head>
+<body>
+
+<!-- Вход с паролем -->
+<div id="lock" class="lock">
+  <div class="lock-box">
+    <div class="lock-icon">∑</div>
+    <p class="lock-text">Это проект по математике.<br>Пароль знает не каждый.</p>
+    <input type="password" id="pass" placeholder="Скажи пароль" autocomplete="off">
+    <button id="enter">Войти</button>
+    <p id="error" class="error"></p>
+  </div>
+</div>
+
+<!-- Основной сайт -->
+<div id="site" class="site hidden">
+
+  <!-- 1. Крыльцо -->
+  <section class="room porch" id="r1">
+    <div class="rug">
+      <p class="small-note reveal">Тема проекта: математика вокруг нас.</p>
+      <h1 class="name reveal">Математика</h1>
+      <div class="big-heart reveal">
+        <svg viewBox="0 0 32 29" class="heart-svg">
+          <text x="16" y="25" text-anchor="middle" font-size="30"
+                font-family="Georgia, serif" font-style="italic" fill="#c98d6b">π</text>
+        </svg>
+      </div>
+      <p class="porch-sub reveal">Этот проект построен как путь: от простых наблюдений — к самому красивому открытию</p>
+      <div class="counter reveal">
+        <p class="counter-num" id="piDigits">3</p>
+        <p class="counter-label">знаков после запятой у числа π<br>и оно продолжается бесконечно</p>
+      </div>
+    </div>
+    <div class="scroll-hint">∧∧∧<br><span>проходи по порядку</span></div>
+  </section>
+
+  <!-- 3. Плед -->
+  <section class="room blanket" id="r3">
+    <h2 class="reveal">Четыре теоремы</h2>
+    <p class="room-note reveal">Доказаны давно — но до сих пор работают каждый день</p>
+    <div class="cozy-list">
+      <div class="cozy reveal">
+        <div class="cozy-head"><span class="knot">∑</span><h3>Теорема Пифагора</h3></div>
+        <p>Квадрат гипотенузы равен сумме квадратов катетов: a² + b² = c². Ей больше двух тысяч лет, и она всё ещё безошибочна — для любого прямоугольного треугольника на свете.</p>
+      </div>
+      <div class="cozy reveal">
+        <div class="cozy-head"><span class="knot">∑</span><h3>Теорема о простых числах</h3></div>
+        <p>Простых чисел бесконечно много. Как бы далеко ни шёл счёт, новое простое число всё равно найдётся — математика проверила это строго, а не «на глазок».</p>
+      </div>
+      <div class="cozy reveal">
+        <div class="cozy-head"><span class="knot">∑</span><h3>Теорема о сумме</h3></div>
+        <p>Юный Гаусс сложил числа от 1 до 100 за секунду и получил 5050. Секрет — в симметрии: 1 + 100, 2 + 99, 3 + 98… каждая пара даёт 101. Работает для любой такой суммы.</p>
+      </div>
+      <div class="cozy reveal">
+        <div class="cozy-head"><span class="knot">∑</span><h3>Теорема о нуле</h3></div>
+        <p>Любое число в нулевой степени равно единице. И это не исключение, а правило, которое делает всю остальную алгебру честной и последовательной.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Холодильник с шпаргалками -->
+  <section class="room fridge-room" id="r4">
+    <h2 class="reveal">Шпаргалки на холодильнике</h2>
+    <p class="room-note reveal">Каждая держится на магнитике. Нажми — перевернётся и покажет факт</p>
+
+    <div class="fridge reveal">
+      <div class="fridge-freezer"></div>
+      <div class="fridge-handle"></div>
+
+      <div class="notes-board">
+        <div class="note n1"><div class="note-inner">
+          <div class="note-face front"><p>факт №1</p></div>
+          <div class="note-face back"><p>a² + b² = c² — теорема Пифагора, самая знаменитая формула школы</p></div>
+        </div></div>
+        <div class="note n2"><div class="note-inner">
+          <div class="note-face front"><p>факт №2</p></div>
+          <div class="note-face back"><p>π нельзя записать до конца: его знаки не повторяются и не обрываются никогда</p></div>
+        </div></div>
+        <div class="note n3"><div class="note-inner">
+          <div class="note-face front"><p>факт №3</p></div>
+          <div class="note-face back"><p>ноль — единственное число, которое римляне не смогли записать римскими цифрами</p></div>
+        </div></div>
+        <div class="note n4"><div class="note-inner">
+          <div class="note-face front"><p>факт №4</p></div>
+          <div class="note-face back"><p>11 × 11 = 121, а 111 × 111 = 12321 — почитай, как красиво читается ответ</p></div>
+        </div></div>
+        <div class="note n5"><div class="note-inner">
+          <div class="note-face front"><p>факт №5</p></div>
+          <div class="note-face back"><p>1 + 2 + 3 + … + 100 = 5050 — трюк Гаусса решает это в одну строку</p></div>
+        </div></div>
+        <div class="note n6"><div class="note-inner">
+          <div class="note-face front"><p>факт №6</p></div>
+          <div class="note-face back"><p>0! = 1 — факториал нуля равен единице, и это доказано логикой, а не магией</p></div>
+        </div></div>
+        <div class="note n7"><div class="note-inner">
+          <div class="note-face front"><p>факт №7</p></div>
+          <div class="note-face back"><p>числа Фибоначчи прячутся в раковинах, подсолнухах и сосновых шишках</p></div>
+        </div></div>
+        <div class="note n8"><div class="note-inner">
+          <div class="note-face front"><p>факт №8</p></div>
+          <div class="note-face back"><p>слово «алгебра» пришло из арабского: «аль-джабр» — «восстановление»</p></div>
+        </div></div>
+        <div class="note n9"><div class="note-inner">
+          <div class="note-face front"><p>факт №9</p></div>
+          <div class="note-face back"><p>перевёртыш: «шалаш» читается одинаково с обеих сторон — числа тоже умеют так, это палиндромы</p></div>
+        </div></div>
+        <div class="note n10"><div class="note-inner">
+          <div class="note-face front"><p>факт №10</p></div>
+          <div class="note-face back"><p>главное: математика — это не про цифры, а про красоту и порядок в мире</p></div>
+        </div></div>
+      </div>
+
+      <div class="fridge-bottom">эти шпаргалки не списать — они только для внимательных</div>
+    </div>
+  </section>
+
+  <!-- 5. Самое важное -->
+  <section class="room blanket feelings" id="r5">
+    <h2 class="reveal">Самое важное</h2>
+    <p class="room-note reveal">Скажу просто, без лишних формул</p>
+    <div class="feel-block reveal">
+      <p class="feel-big">Математика — это язык,<br>на котором говорит Вселенная.</p>
+      <p class="feel-big">И у этого языка красивое произношение.</p>
+      <p class="feel-text reveal">Самое красивое в математике случается, когда порядок встречается с симметрией: узоры, отражения, мелодии, идущие вспять. Одна из таких страниц — симметрия, и именно ей посвящён следующий проект. Он ждёт в самом конце пути.</p>
+    </div>
+  </section>
+
+  <!-- 6. Исследовательская работа -->
+  <section class="room letter-room" id="r6">
+    <h2 class="reveal">Исследовательская работа</h2>
+    <p class="room-note reveal">Запечатана. Открывать — когда дойдёшь до конца</p>
+    <div class="envelope-wrap reveal">
+      <div class="envelope-card" id="envelopeClosed">
+        <div class="stamp">∑</div>
+        <p class="envelope-addr">Главный вывод,<br>впечатанный в конверт</p>
+        <button id="openLetter">Раскрыть работу</button>
+      </div>
+      <div class="letter-paper hidden" id="letterOpen">
+        <p>Здесь впиши главный вывод проекта — то, что хочется рассказать у доски.</p>
+        <p>Не бойся простых слов: главное, чтобы было понятно. Самые сильные доказательства в математике как раз короткие.</p>
+        <p class="sign">— автор проекта</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Дополнительное задание -->
+  <section class="room goodbye" id="r7">
+    <h2 class="reveal">Дополнительное задание</h2>
+    <p class="room-note reveal">За кодом прячется настоящий учебный проект — про симметрию</p>
+    <div class="ways">
+      <button type="button" class="way reveal" id="mailWay">
+        <span class="way-icon">∑</span>
+        <span class="way-name">Почта</span>
+        <span class="way-sub">открывается по коду</span>
+      </button>
+      <a href="https://wa.me/79001234567" class="way reveal">
+        <span class="way-icon">✦</span>
+        <span class="way-name">WhatsApp</span>
+        <span class="way-sub">вопросы по проекту — сюда</span>
+      </a>
+    </div>
+    <p class="sign-off reveal">Удачи на защите!</p>
+    <p class="house-note">этот проект решён. правильный ответ: в конце пути — симметрия</p>
+  </section>
+
+</div>
+
+<!-- Плашка с кодом: спрятана наглухо, открывается только по кнопке «Почта» -->
+<div id="codeOverlay" class="code-overlay" style="display:none;">
+  <div class="code-box">
+    <button type="button" class="code-close" id="codeClose">×</button>
+    <p class="code-title">Введите код</p>
+    <p class="code-sub">Эта почта открывается только по коду</p>
+    <input type="text" id="codeInput" placeholder="Введите код" autocomplete="off">
+    <button id="codeSubmit">Открыть почту</button>
+    <p id="codeError" class="error"></p>
+  </div>
+</div>
+
+<script src="polina.js"></script>
+</body>
+</html>
